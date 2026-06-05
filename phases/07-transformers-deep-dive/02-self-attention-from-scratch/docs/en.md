@@ -306,6 +306,19 @@ The key difference: multi-head attention runs multiple attention functions in pa
 This lesson produces:
 - `outputs/prompt-attention-explainer.md` - a prompt for explaining attention through the database lookup analogy
 
+## 🎓 Tutoring Insights
+
+- **The Q, K, V Confusion:** This is the #1 hurdle in Phase 7.
+  - **Analogy:** Use the **Library Search**.
+    - **Query (Q):** What you type in the search bar.
+    - **Key (K):** The book's tags and title.
+    - **Value (V):** The actual content inside the book.
+    - **Attention:** The matching process between your search string and the tags.
+- **Why divide by sqrt(dk)?**
+  - **Teaching Tip:** Explain it as **"Volume Normalization."** In high dimensions, dot products get so "Loud" (Large) that the Softmax function gets "Deaf" (Gradients go to zero). Scaling keeps the volume at a level where the model can still "Hear" (Learn).
+- **Parallelism vs. RNNs:**
+  - **Analogy:** An RNN is like a **Single-Threaded loop**. A Transformer is like a **Parallel Map/Reduce**.
+
 ## Exercises
 
 1. Modify `scaled_dot_product_attention` to accept an optional mask matrix that sets certain positions to negative infinity before softmax (this is how causal/decoder masking works)

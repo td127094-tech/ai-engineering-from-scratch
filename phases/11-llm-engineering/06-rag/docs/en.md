@@ -394,6 +394,15 @@ This lesson produces:
 - `outputs/prompt-rag-architect.md` -- a prompt for designing RAG systems for specific use cases
 - `outputs/skill-rag-pipeline.md` -- a skill that teaches agents how to build and debug RAG pipelines
 
+## 🎓 Tutoring Insights
+
+- **The "Library" Analogy:** Students struggle with the difference between a Model and a Vector DB.
+  - **Teaching Tip:** The LLM is the **Librarian** (knows how to read and reason). The Vector DB is the **Bookshelves**. RAG is the Librarian walking to the shelf, picking a book, and reading it to answer your question.
+- **Chunking Size Pitfall:** Beginners often want "Infinite Context."
+  - **Analogy:** Compare it to **SQL Pagination**. You don't load the whole DB into the View; you fetch just the "Page" (Chunk) you need. Too small and you lose the sentence context; too large and you get "Noise."
+- **Retrieval vs. Generation:**
+  - **Teaching Tip:** If the answer is wrong, first check if the Librarian picked the **wrong book** (Retrieval Failure) or if they **misread it** (Generation Failure).
+
 ## Exercises
 
 1. Replace the TF-IDF embeddings with a simple bag-of-words approach (binary: 1 if word present, 0 if not). Compare retrieval quality on the sample documents. TF-IDF should outperform because it weights rare words higher.

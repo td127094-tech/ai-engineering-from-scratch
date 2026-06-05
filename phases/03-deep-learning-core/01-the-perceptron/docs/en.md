@@ -352,6 +352,15 @@ A single perceptron can only draw straight lines. Stack them, and you can draw a
 This lesson produces:
 - `outputs/skill-perceptron.md` - a skill covering when single-layer vs multi-layer architectures are needed
 
+## 🎓 Tutoring Insights
+
+- **The XOR Stumbling Block:** Students often struggle with *why* XOR fails but AND works.
+  - **Analogy:** Use a "Straight Fence" analogy. If you have black and white sheep on a field, and the white sheep are in the Top-Left and Bottom-Right corners, you can't build one straight fence to separate them. You need two fences and a gate between them (a hidden layer).
+- **Weights vs. Bias:** Beginners often think Bias is just "another weight."
+  - **Analogy:** Bias is the "Default State." Even if all inputs are 0, the bias determines if the neuron fires. It's like a base subscription fee before you add usage costs (weights).
+- **Linear Separability:** This is a dry term.
+  - **Teaching Tip:** Have students try to draw a single line on a piece of paper to separate XOR dots. When they realize they can't, the "Need for Layers" clicks instantly.
+
 ## Exercises
 
 1. Train a perceptron on a NAND gate (the universal gate - any logic circuit can be built from NAND). Verify its weights and bias form a valid decision boundary.
