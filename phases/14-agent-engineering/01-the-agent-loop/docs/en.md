@@ -101,6 +101,15 @@ Reference the framework docs as you learn them:
 
 `outputs/skill-agent-loop.md` is a reusable skill that any agent you build can load to explain the ReAct loop and generate a correct reference implementation for any language or runtime.
 
+## 🎓 Tutoring Insights
+
+- **Agents vs. Chat:** Students think anything with an LLM is an agent.
+  - **Analogy:** A Chatbot is like a **Static Website**. An Agent is like a **Background Service** with a while-loop.
+- **The "Infinite Loop" Panic:**
+  - **Teaching Tip:** Always implement a `max_iterations` counter first. It's like a **TTL (Time to Live)** in networking or a loop counter in a recursive function.
+- **Thought vs. Action:**
+  - **Analogy:** The "Thought" is the **Logger/Debugger**. The "Action" is the **API Call**. If the model doesn't "Think" before it "Acts," it's like a developer writing code without a plan—it usually fails on the first edge case.
+
 ## Exercises
 
 1. Add a `max_tool_calls_per_turn` cap. What breaks if the model issues three calls but you only execute the first two?

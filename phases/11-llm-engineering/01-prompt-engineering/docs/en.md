@@ -983,6 +983,15 @@ This lesson produces two outputs:
 
 `outputs/skill-prompt-patterns.md` -- a decision framework for choosing the right prompt pattern based on your task type, required reliability, and target model.
 
+## 🎓 Tutoring Insights
+
+- **Instruction vs. Conversation:** Beginners treat LLMs like humans ("Please could you...").
+  - **Analogy:** Tell students to treat the model like a **CLI (Command Line Interface)**. It doesn't need politeness; it needs exact flags and parameters.
+- **Role Prompting Misconception:** Students think the model "becomes" the person.
+  - **Teaching Tip:** Explain that it just changes the "Lookup Table" (Probability Distribution) it uses to pick words.
+- **The "Vague Prompt" Trap:** Students often give 1-sentence prompts and get 1-sentence answers.
+  - **Analogy:** Comparing it to a **Software Spec**. If the spec is 1 line, the PR will be wrong. A good prompt is a "Feature Spec."
+
 The Python code (`code/prompt_engineering.py`) is a standalone testing harness. Swap in real API calls by replacing `simulate_llm_call` with actual HTTP requests to OpenAI, Anthropic, and Google APIs. The pattern library, builder, scorer, and comparison logic all work without modification.
 
 ## Exercises
